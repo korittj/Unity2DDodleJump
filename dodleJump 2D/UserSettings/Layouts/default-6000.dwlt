@@ -236,7 +236,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 1
   m_Script: {fileID: 12006, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: ConsoleWindow
+  m_Name: ProjectBrowser
   m_EditorClassIdentifier: 
   m_Children: []
   m_Position:
@@ -245,14 +245,14 @@ MonoBehaviour:
     y: 446.4
     width: 1154.4
     height: 270.4
-  m_MinSize: {x: 101, y: 126}
-  m_MaxSize: {x: 4001, y: 4026}
-  m_ActualView: {fileID: 17}
+  m_MinSize: {x: 231, y: 276}
+  m_MaxSize: {x: 10001, y: 10026}
+  m_ActualView: {fileID: 16}
   m_Panes:
   - {fileID: 16}
   - {fileID: 17}
-  m_Selected: 1
-  m_LastSelected: 0
+  m_Selected: 0
+  m_LastSelected: 1
 --- !u!114 &11
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -1314,9 +1314,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: -0.3557799, y: -1.4531305, z: 0.042266663}
+    m_Target: {x: 0.49719524, y: -0.1921215, z: 1.5588193}
     speed: 2
-    m_Value: {x: -0.3557799, y: -1.4531305, z: 0.042266663}
+    m_Value: {x: 0.49719524, y: -0.1921215, z: 1.5588193}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1366,9 +1366,9 @@ MonoBehaviour:
     speed: 2
     m_Value: {x: 0, y: 0, z: 0, w: 1}
   m_Size:
-    m_Target: 5.7733192
+    m_Target: 5.9722805
     speed: 2
-    m_Value: 5.7733192
+    m_Value: 5.9722805
   m_Ortho:
     m_Target: 1
     speed: 2
@@ -1386,7 +1386,7 @@ MonoBehaviour:
     m_FarClip: 10000
     m_DynamicClip: 1
     m_OcclusionCulling: 0
-  m_LastSceneViewRotation: {x: -0.08717229, y: 0.89959055, z: -0.21045254, w: -0.3726226}
+  m_LastSceneViewRotation: {x: -0.11468086, y: 0.86031634, z: -0.22206798, w: -0.44428658}
   m_LastSceneViewOrtho: 0
   m_Viewpoint:
     m_SceneView: {fileID: 15}
@@ -1471,13 +1471,13 @@ MonoBehaviour:
   m_FolderTreeState:
     scrollPos: {x: 0, y: 36.400024}
     m_SelectedIDs:
-    - m_Data: 51124
+    - m_Data: 51116
     m_LastClickedID:
-      m_Data: 51124
+      m_Data: 51116
     m_ExpandedIDs:
     - m_Data: 0
     - m_Data: 50806
-    - m_Data: 51116
+    - m_Data: 51108
     - m_Data: 1000000000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
@@ -1538,9 +1538,8 @@ MonoBehaviour:
       m_Icon: {fileID: 0}
       m_ResourceFile: 
   m_ListAreaState:
-    m_SelectedInstanceIDs:
-    - m_Data: 47598
-    m_LastClickedInstanceID: 47598
+    m_SelectedInstanceIDs: []
+    m_LastClickedInstanceID: 0
     m_HadKeyboardFocusLastEvent: 1
     m_ExpandedInstanceIDs: []
     m_RenameOverlay:

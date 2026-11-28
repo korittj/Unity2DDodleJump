@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 3292620027215425103}
   - component: {fileID: 4614921599968855043}
   - component: {fileID: 7297500270038817315}
+  - component: {fileID: 6091967226627917562}
   m_Layer: 0
   m_Name: Platform level1
   m_TagString: Untagged
@@ -186,3 +187,16 @@ PlatformEffector2D:
   m_UseSideFriction: 0
   m_UseSideBounce: 0
   m_SideArc: 1
+--- !u!114 &6091967226627917562
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6155787312603546442}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 412557fab8b523b4c86d967fbaa1872a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Platform
+  jumpForce: 10
