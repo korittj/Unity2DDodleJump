@@ -8,7 +8,7 @@ public class Platform : MonoBehaviour
     private float jumpForce;
 
    private void OnCollisionEnter2D(Collision2D col)
-    {
+   {
       if (col.relativeVelocity.y < 0.0f)
       {
             if (col.gameObject.TryGetComponent<Rigidbody2D>(out Rigidbody2D rb))
@@ -20,5 +20,14 @@ public class Platform : MonoBehaviour
 
    }
 
+    private void OnBecameInvisible()
+    {
+        if(Camera.main == null) return;
+        if (transform.position.y < Camera.main.transform.position.y - 10)
+        {            
+           Destroy(gameObject);
+        }
+    
+    }
 
 }
