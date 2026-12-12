@@ -19,7 +19,7 @@ MonoBehaviour:
     width: 1536
     height: 772.8
   m_ShowMode: 4
-  m_Title: Game
+  m_Title: Scene
   m_RootView: {fileID: 2}
   m_MinSize: {x: 875, y: 300}
   m_MaxSize: {x: 10000, y: 10000}
@@ -693,7 +693,6 @@ MonoBehaviour:
       m_LastClickedID:
         m_Data: 0
       m_ExpandedIDs:
-      - m_Data: -6726
       - m_Data: -1358
       m_RenameOverlay:
         m_UserAcceptedRename: 0
@@ -1315,9 +1314,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: 3.592152, y: 1.9380169, z: -0.2155841}
+    m_Target: {x: 4.315639, y: 0.14349258, z: -0.13247335}
     speed: 2
-    m_Value: {x: 3.592152, y: 1.9380169, z: -0.2155841}
+    m_Value: {x: 4.315639, y: 0.14349258, z: -0.13247335}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1367,9 +1366,9 @@ MonoBehaviour:
     speed: 2
     m_Value: {x: 0, y: 0, z: 0, w: 1}
   m_Size:
-    m_Target: 22.310616
+    m_Target: 13.99949
     speed: 2
-    m_Value: 22.310616
+    m_Value: 13.99949
   m_Ortho:
     m_Target: 1
     speed: 2
@@ -1452,7 +1451,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets/prefabs
+    - Assets/Scripts/Mono
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -1462,7 +1461,7 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 96
   m_LastFolders:
-  - Assets/prefabs
+  - Assets/Scripts/Mono
   m_LastFoldersGridSize: 96
   m_LastProjectPath: C:\Users\kari ttt\Desktop\uniti project pakc!!!\GitHubProjects\Unity2DDodleJump\dodleJump
     2D
@@ -1472,13 +1471,13 @@ MonoBehaviour:
   m_FolderTreeState:
     scrollPos: {x: 0, y: 51.600006}
     m_SelectedIDs:
-    - m_Data: 51116
+    - m_Data: 51206
     m_LastClickedID:
-      m_Data: 51116
+      m_Data: 51206
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 50822
-    - m_Data: 51120
+    - m_Data: 50906
+    - m_Data: 50908
     - m_Data: 1000000000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
@@ -1512,7 +1511,8 @@ MonoBehaviour:
       m_Data: 0
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 50822
+    - m_Data: 50906
+    - m_Data: 50908
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 

@@ -216,7 +216,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelGeneratorScript
   playerT: {fileID: 1090465212}
-  platformPrefab: {fileID: 6155787312603546442, guid: 063b305a8bf2b8141a126ca1877ab965, type: 3}
+  platformPrefabs:
+  - {fileID: 6155787312603546442, guid: 063b305a8bf2b8141a126ca1877ab965, type: 3}
+  - {fileID: 5708833709899998375, guid: 63b74a4f9521b4a4ba20c8f568f20e19, type: 3}
   minX: -5
   maxX: 5
   minYGap: 1

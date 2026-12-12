@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 4614921599968855043}
   - component: {fileID: 7297500270038817315}
   - component: {fileID: 6091967226627917562}
+  - component: {fileID: -4544332291160197059}
   m_Layer: 0
   m_Name: Platform level1
   m_TagString: Untagged
@@ -85,7 +86,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -794798347, guid: 001e3735dd3804a4d8a705616f755375, type: 3}
+  m_Sprite: {fileID: -1755132774, guid: 001e3735dd3804a4d8a705616f755375, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -200,3 +201,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Platform
   jumpForce: 10
+--- !u!114 &-4544332291160197059
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6155787312603546442}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceee6754c3b9ad3469ce56a6d3bb5bc8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DespawnObject
