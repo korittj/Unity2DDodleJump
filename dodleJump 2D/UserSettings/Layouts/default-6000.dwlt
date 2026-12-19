@@ -1314,9 +1314,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: 4.315639, y: 0.14349258, z: -0.13247335}
+    m_Target: {x: 8.301561, y: -5.92919, z: -0.15522514}
     speed: 2
-    m_Value: {x: 4.315639, y: 0.14349258, z: -0.13247335}
+    m_Value: {x: 8.301561, y: -5.92919, z: -0.15522514}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1366,9 +1366,9 @@ MonoBehaviour:
     speed: 2
     m_Value: {x: 0, y: 0, z: 0, w: 1}
   m_Size:
-    m_Target: 13.99949
+    m_Target: 16.274626
     speed: 2
-    m_Value: 13.99949
+    m_Value: 16.274626
   m_Ortho:
     m_Target: 1
     speed: 2
@@ -1451,7 +1451,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets/Scripts/Mono
+    - Assets/prefabs
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -1461,7 +1461,7 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 96
   m_LastFolders:
-  - Assets/Scripts/Mono
+  - Assets/prefabs
   m_LastFoldersGridSize: 96
   m_LastProjectPath: C:\Users\kari ttt\Desktop\uniti project pakc!!!\GitHubProjects\Unity2DDodleJump\dodleJump
     2D
@@ -1469,15 +1469,15 @@ MonoBehaviour:
     m_IsLocked: 0
   m_LastLocalAssetsSearchArea: 1
   m_FolderTreeState:
-    scrollPos: {x: 0, y: 51.600006}
+    scrollPos: {x: 0, y: 83.600006}
     m_SelectedIDs:
-    - m_Data: 51206
+    - m_Data: 51230
     m_LastClickedID:
-      m_Data: 51206
+      m_Data: 51230
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 50906
-    - m_Data: 50908
+    - m_Data: 50936
+    - m_Data: 51234
     - m_Data: 1000000000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
@@ -1511,8 +1511,7 @@ MonoBehaviour:
       m_Data: 0
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 50906
-    - m_Data: 50908
+    - m_Data: 50936
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1541,7 +1540,7 @@ MonoBehaviour:
   m_ListAreaState:
     m_SelectedInstanceIDs: []
     m_LastClickedInstanceID: 0
-    m_HadKeyboardFocusLastEvent: 0
+    m_HadKeyboardFocusLastEvent: 1
     m_ExpandedInstanceIDs: []
     m_RenameOverlay:
       m_UserAcceptedRename: 0

@@ -7,21 +7,24 @@ public class LevelGeneratorScript : MonoBehaviour
     private Transform playerT;
     [SerializeField]
     private GameObject[] platformPrefabs;
+    [SerializeField]
+    private BonusCreator bonusCreator;
 
     [Header("SpawnArea")]
-    [SerializeField]
-    private float minX = -5f;
-    [SerializeField]
-    private float maxX = 5f;
     [SerializeField]
     private float minYGap = 2.2f;
     [SerializeField]
     private float maxYGap = 4f;
     [SerializeField]
     private float spawnAheadDist = 12f;
+    [Header("Variables")]
+    [SerializeField]
+    private float basicPlatformSpawnChance = 0.9f;
 
     private float highestY;
     private Camera mainCam;
+    private float minX = -2.2f;
+    private float maxX = 2.2f;
 
     private void Start()
     {
@@ -29,6 +32,8 @@ public class LevelGeneratorScript : MonoBehaviour
         float baseY = playerT.position.y;
         highestY = baseY - 2f;
    
+        CalculateSpawnBoundsX();
+
         SpawnUntil(baseY + spawnAheadDist);
     }
     private void Update()
@@ -57,18 +62,28 @@ public class LevelGeneratorScript : MonoBehaviour
           highestY += Random.Range(safeMinGap, safeMaxGap);
           float randX = Random.Range(minX, maxX);
 
-            Instantiate(platformPrefabs[GetPlatformIndex()], new Vector3(randX, highestY, 0f), Quaternion.identity);
+
+            var platform = Instantiate(platformPrefabs[GetPlatformIndex()], new Vector3(randX, highestY, 0f), Quaternion.identity);
+
+            bonusCreator.TrySpawn(platform.transform);
 
             safetyCounter++;
         }
     }
     private int GetPlatformIndex()
     { 
-       var chance = Random.Range(0f, 1f);
-        if (chance < 0.5f)
-        { 
-           return 1;
-        }
-         return 0;
+       if (platformPrefabs.Length == 1) return 0;
+       if (Random.value < basicPlatformSpawnChance) return 0;
+       
+        return Random.Range(1, platformPrefabs.Length);
     }
+    private void CalculateSpawnBoundsX()
+    {
+     float halfWidth = mainCam.orthographicSize * mainCam.aspect;
+     minX = -halfWidth;
+     maxX = halfWidth;
+    }
+
+
+
 }

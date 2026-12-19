@@ -196,6 +196,7 @@ GameObject:
   m_Component:
   - component: {fileID: 201869170}
   - component: {fileID: 201869169}
+  - component: {fileID: 201869171}
   m_Layer: 0
   m_Name: LevelGenerator
   m_TagString: Untagged
@@ -219,11 +220,11 @@ MonoBehaviour:
   platformPrefabs:
   - {fileID: 6155787312603546442, guid: 063b305a8bf2b8141a126ca1877ab965, type: 3}
   - {fileID: 5708833709899998375, guid: 63b74a4f9521b4a4ba20c8f568f20e19, type: 3}
-  minX: -5
-  maxX: 5
+  bonusCreator: {fileID: 201869171}
   minYGap: 1
   maxYGap: 4
   spawnAheadDist: 12
+  basicPlatformSpawnChance: 0.9
 --- !u!4 &201869170
 Transform:
   m_ObjectHideFlags: 0
@@ -239,6 +240,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &201869171
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 201869168}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97d1655179e12ab49834b311270261b7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BonusCreator
+  bonusSpawnChance: 0.25
+  bonusOffsetY: 0.8
+  bonusPrefabs:
+  - {fileID: 5968026565371626901, guid: 299bea3230f514f45becf9457aa4f5ad, type: 3}
 --- !u!1 &217621634
 GameObject:
   m_ObjectHideFlags: 0
